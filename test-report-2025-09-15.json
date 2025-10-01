@@ -1,0 +1,92 @@
+{
+  "passed": 13,
+  "failed": 4,
+  "total": 17,
+  "details": [
+    {
+      "name": "signup",
+      "status": "PASSED",
+      "message": "User registered successfully"
+    },
+    {
+      "name": "login",
+      "status": "PASSED",
+      "message": "Login successful"
+    },
+    {
+      "name": "loginInvalidPassword",
+      "status": "PASSED",
+      "message": "Invalid password rejected correctly"
+    },
+    {
+      "name": "checkStatus",
+      "status": "FAILED",
+      "error": "Request failed with status code 404"
+    },
+    {
+      "name": "initiate2FA",
+      "status": "FAILED",
+      "error": "Request failed with status code 404"
+    },
+    {
+      "name": "createCard",
+      "status": "PASSED",
+      "message": "Card created: **** **** **** 5612"
+    },
+    {
+      "name": "listCards",
+      "status": "PASSED",
+      "message": "Found 1 cards"
+    },
+    {
+      "name": "freezeCard",
+      "status": "PASSED",
+      "message": "Card frozen successfully"
+    },
+    {
+      "name": "unfreezeCard",
+      "status": "PASSED",
+      "message": "Card unfrozen successfully"
+    },
+    {
+      "name": "fundCard",
+      "status": "PASSED",
+      "message": "Card funded, new balance: $150"
+    },
+    {
+      "name": "createCharge",
+      "status": "FAILED",
+      "error": "Missing required fields: amount, currency, name, description"
+    },
+    {
+      "name": "listCharges",
+      "status": "ERROR",
+      "error": "Cannot read properties of undefined (reading 'data')"
+    },
+    {
+      "name": "getHistory",
+      "status": "PASSED",
+      "message": "Transaction history retrieved"
+    },
+    {
+      "name": "getCryptoPrice",
+      "status": "PASSED",
+      "message": "BTC Price: $114500.16000000"
+    },
+    {
+      "name": "unauthorizedAccess",
+      "status": "PASSED",
+      "message": "Unauthorized access blocked correctly"
+    },
+    {
+      "name": "sqlInjection",
+      "status": "PASSED",
+      "message": "SQL injection attempt blocked"
+    },
+    {
+      "name": "terminateCard",
+      "status": "PASSED",
+      "message": "Card terminated"
+    }
+  ]
+}
